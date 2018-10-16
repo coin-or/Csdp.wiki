@@ -11,7 +11,7 @@ Detailed descriptions of CSDP and its parallel version can be found in the follo
  * B. Borchers and J. G. Young.  [Implementation of a primal-dual method of a primal-dual method for SDP on a shared memory parallel architecture](http://dx.doi.org/10.1007/s10589-007-9030-3) Computational Optimization and Applications 37(3):355-369, 2007.  [Preprint](http://euler.nmt.edu/~brian/csdpparimp.pdf)
 
 CSDP has been used as an SDP solver within a number of other research projects.  A 
-[wiki:CSDPUsed list of publications in which CSDP has been used] is available.  
+[list of publication which CSDP has been used](https://github.com/coin-or/Csdp/wiki/Publications-in-Which-CSDP-Has-Been-Used) is available.  
 
 The [SDPLIB](http://euler.nmt.edu/~brian/sdplib/) collection of test problems in semidefinite programming can be used to test your installation of CSDP.
 
