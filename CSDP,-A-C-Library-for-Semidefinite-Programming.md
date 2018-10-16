@@ -23,7 +23,7 @@ The most recent stable version of CSDP is 6.2.0.  Precompiled binary version of 
 
  * [CSDP 6.2.0 for x86_64 Linux](http://www.coin-or.org/download/binary/Csdp/csdp6.2.0linuxx86_64.tgz) 
 
-Please [contact the author, borchers@nmt.edu,](mailto:borchers@nmt.edu) if you need a binary version for some other computer architecture/OS.
+Please contact the author, [borchers@nmt.edu,](mailto:borchers@nmt.edu) if you need a binary version for some other computer architecture/OS.
 
 You can obtain a copy of the source code by downloading a 
 [compressed tar archive](https://github.com/coin-or/Csdp/archive/releases/6.2.0.tar.gz) 
@@ -42,11 +42,11 @@ for general discussion of CSDP and the
 [http://list.coin-or.org/mailman/listinfo/csdp-tickets CSDP tickets mailing list] for tracking bug reports.
 If you would like to submit a ticket, you must first [https://projects.coin-or.org/Csdp/register register with TRAC].  
 
-If you have questions about this web site or the code, please contact the [mailto:borchers@nmt.edu author].
+If you have questions about this web site or the code, please contact the [author](mailto:borchers@nmt.edu author).
 
 Several software packages have built on CSDP or interfaced CSDP to other programming languages:
 
-Ivan D. Ivanov at TU Delft has also modified an earlier version of CSDP for use on a distributed memory system.  His version of CSDP is available at [http://lyrawww.uvt.nl/~edeklerk/PCSDP/](http://lyrawww.uvt.nl/~edeklerk/PCSDP/).
+Ivan D. Ivanov at TU Delft has also modified an earlier version of CSDP for use on a distributed memory system.  His version of CSDP is available at [http://lyrawww.uvt.nl/~edeklerk/PCSDP/]http://lyrawww.uvt.nl/~edeklerk/PCSDP/).
 
 Hector Corrada Bravo has developed [an interface between R and CSDP](http://cran.r-project.org/web/packages/Rcsdp/index.html an interface between R and CSDP).
 
