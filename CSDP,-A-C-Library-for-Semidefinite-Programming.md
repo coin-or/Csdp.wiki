@@ -46,13 +46,13 @@ If you have questions about this web site or the code, please contact the [mailt
 
 Several software packages have built on CSDP or interfaced CSDP to other programming languages:
 
-Ivan D. Ivanov at TU Delft has also modified an earlier version of CSDP for use on a distributed memory system.  His version of CSDP is available at [http://lyrawww.uvt.nl/~edeklerk/PCSDP/ http://lyrawww.uvt.nl/~edeklerk/PCSDP/].
+Ivan D. Ivanov at TU Delft has also modified an earlier version of CSDP for use on a distributed memory system.  His version of CSDP is available at [http://lyrawww.uvt.nl/~edeklerk/PCSDP/](http://lyrawww.uvt.nl/~edeklerk/PCSDP/).
 
-Hector Corrada Bravo has developed [http://cran.r-project.org/web/packages/Rcsdp/index.html an interface between R and CSDP.]
+Hector Corrada Bravo has developed [an interface between R and CSDP](http://cran.r-project.org/web/packages/Rcsdp/index.html an interface between R and CSDP).
 
-Benjamin Kern is developing a [http://ifatwww.et.uni-magdeburg.de/syst/about_us/people/kern/index.shtml Python interface to CSDP].
+Benjamin Kern is developing a [Python interface to CSDP](http://ifatwww.et.uni-magdeburg.de/syst/about_us/people/kern/index.shtml).
 
-Benoit Legat and Elias Kuthe have developed [http://github.com/JuliaOpt/CSDP.jl a Julia interface to CSDP].
+Benoit Legat and Elias Kuthe have developed [A Julia interface to CSDP](http://github.com/JuliaOpt/CSDP.jl).
 
 
 
