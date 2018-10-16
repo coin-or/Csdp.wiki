@@ -1,16 +1,14 @@
-
-= CSDP, A C Library for Semidefinite Programming =
-
 This is the project page for the CSDP project of COIN-OR.  
+
 CSDP is a library of routines that implements a predictor corrector variant of the semidefinite programming algorithm of Helmberg, Rendl, Vanderbei, and Wolkowicz. The main advantages of this code are that it is written to be used as a callable subroutine, it is written in C for efficiency, the code runs in parallel on shared memory multi-processor systems, and it makes effective use of sparsity in the constraint matrices.  CSDP has been compiled on many different systems.  The code should work on any system with an ANSI C Compiler and BLAS/LAPACK libraries. 
 
 Detailed descriptions of CSDP and its parallel version can be found in the following papers.  
  
- * B. Borchers.  [http://dx.doi.org/10.1080/10556789908805765 CSDP, A C Library for Semidefinite Programming].   Optimization Methods and Software 11(1):613-623, 1999.  [http://euler.nmt.edu/~brian/csdppaper.pdf Preprint].
+ * B. Borchers.  [CSDP, A C Library For Semidefinite Programming.(http://dx.doi.org/10.1080/10556789908805765)  Optimization Methods and Software 11(1):613-623, 1999.  [Preprint](http://euler.nmt.edu/~brian/csdppaper.pdf)
 
- * B. Borchers.  [http://dx.doi.org/10.1080/10556789908805764 CSDP 2.3 User's Guide].   Optimization Methods and Software 11(1):597-611, 1999.  [http://euler.nmt.edu/~brian/csdpuser23.pdf Preprint].
+ * B. Borchers.  [CSDP 2.3 User's Guide](http://dx.doi.org/10.1080/10556789908805764) Optimization Methods and Software 11(1):597-611, 1999.  [Preprint](http://euler.nmt.edu/~brian/csdpuser23.pdf) 
 
- * B. Borchers and J. G. Young.  [http://dx.doi.org/10.1007/s10589-007-9030-3 Implementation of a primal–dual method for SDP on a shared memory parallel architecture].  Computational Optimization and Applications 37(3):355-369, 2007.  [http://euler.nmt.edu/~brian/csdpparimp.pdf Preprint].
+ * B. Borchers and J. G. Young.  [Implementation of a primal-dual method of a primal-dual method for SDP on a shared memory parallel architecture](http://dx.doi.org/10.1007/s10589-007-9030-3) Computational Optimization and Applications 37(3):355-369, 2007.  [Preprint]http://euler.nmt.edu/~brian/csdpparimp.pdf)
 
 CSDP has been used as an SDP solver within a number of other research projects.  A 
 [wiki:CSDPUsed list of publications in which CSDP has been used] is available.  
