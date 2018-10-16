@@ -26,7 +26,7 @@ The most recent stable version of CSDP is 6.2.0.  Precompiled binary version of 
 Please [contact the author, borchers@nmt.edu,](mailto:borchers@nmt.edu) if you need a binary version for some other computer architecture/OS.
 
 You can obtain a copy of the source code by downloading a 
-[compressed tar archive]https://github.com/coin-or/Csdp/archive/releases/6.2.0.tar.gz) 
+[compressed tar archive](https://github.com/coin-or/Csdp/archive/releases/6.2.0.tar.gz) 
 Instructions for building and installing CSDP can be found in the INSTALL file in the top-level Csdp directory.  
 
 If you want to access the most recent development version of CSDP, then you can obtain a copy by first installing the subversion tools on your system and then using the svn command:
