@@ -15,13 +15,13 @@ CSDP has been used as an SDP solver within a number of other research projects. 
 
 The [SDPLIB](http://euler.nmt.edu/~brian/sdplib/) collection of test problems in semidefinite programming can be used to test your installation of CSDP.
 
-The current version of the [https://projects.coin-or.org/Csdp/attachment/wiki/WikiStart/csdpuser.pdf CSDP User's Guide] is also available.
+The current version of the [CSDP User's Guide](https://projects.coin-or.org/Csdp/attachment/wiki/WikiStart/csdpuser.pdf) is also available.
   
 The most recent stable version of CSDP is 6.2.0.  Precompiled binary version of CSDP for Windows and Linux are available:
 
- * [http://www.coin-or.org/download/binary/Csdp/csdp6.2.0win64.zip CSDP 6.2.0 for 64 bit Windows 7, 8, 10]
- * [http://www.coin-or.org/download/binary/Csdp/csdp6.2.0linuxx86_64.tgz CSDP 6.2.0 for x86_64 linux]
+ * [CSDP 6.2.0 for 64 bit Windows 7, 8, 10](http://www.coin-or.org/download/binary/Csdp/csdp6.2.0win64.zip)
 
+ * [CSDP 6.2.0 for x86_64 Linux](http://www.coin-or.org/download/binary/Csdp/csdp6.2.0linuxx86_64.tgz CSDP 6.2.0 for x86_64 linux)
 
 Please [contact the author, borchers@nmt.edu,](mailto:borchers@nmt.edu) if you need a binary version for some other computer architecture/OS.
 
