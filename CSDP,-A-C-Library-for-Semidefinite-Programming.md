@@ -4,7 +4,7 @@ CSDP is a library of routines that implements a predictor corrector variant of t
 
 Detailed descriptions of CSDP and its parallel version can be found in the following papers.  
  
- * B. Borchers.  [CSDP, A C Library For Semidefinite Programming.]http://dx.doi.org/10.1080/10556789908805765)  Optimization Methods and Software 11(1):613-623, 1999.  [Preprint](http://euler.nmt.edu/~brian/csdppaper.pdf)
+ * B. Borchers.  [CSDP, A C Library For Semidefinite Programming.](http://dx.doi.org/10.1080/10556789908805765)  Optimization Methods and Software 11(1):613-623, 1999.  [Preprint](http://euler.nmt.edu/~brian/csdppaper.pdf)
 
  * B. Borchers.  [CSDP 2.3 User's Guide](http://dx.doi.org/10.1080/10556789908805764) Optimization Methods and Software 11(1):597-611, 1999.  [Preprint](http://euler.nmt.edu/~brian/csdpuser23.pdf) 
 
@@ -13,7 +13,7 @@ Detailed descriptions of CSDP and its parallel version can be found in the follo
 CSDP has been used as an SDP solver within a number of other research projects.  A 
 [wiki:CSDPUsed list of publications in which CSDP has been used] is available.  
 
-The [http://euler.nmt.edu/~brian/sdplib/ SDPLIB] collection of test problems in semidefinite programming can be used to test your installation of CSDP.
+The [SDPLIB](http://euler.nmt.edu/~brian/sdplib/) collection of test problems in semidefinite programming can be used to test your installation of CSDP.
 
 The current version of the [https://projects.coin-or.org/Csdp/attachment/wiki/WikiStart/csdpuser.pdf CSDP User's Guide] is also available.
   
@@ -23,21 +23,19 @@ The most recent stable version of CSDP is 6.2.0.  Precompiled binary version of 
  * [http://www.coin-or.org/download/binary/Csdp/csdp6.2.0linuxx86_64.tgz CSDP 6.2.0 for x86_64 linux]
 
 
-Please [mailto:borchers@nmt.edu contact the author] if you need a binary version for some other computer architecture/OS.
+Please [contact the authors ,borchers@nmt.edu,](mailto:borchers@nmt.edu) if you need a binary version for some other computer architecture/OS.
 
 You can obtain a copy of the source code by downloading a 
-[http://www.coin-or.org/download/source/Csdp/Csdp-6.2.0.tgz compressed tar archive].
-Instructions for building and installing CSDP can be found in the INSTALL file in the top level Csdp directory.  
+[compressed tar archive](http://www.coin-or.org/download/source/Csdp/Csdp-6.2.0.tgz) 
+Instructions for building and installing CSDP can be found in the INSTALL file in the top-level Csdp directory.  
 
 If you want to access the most recent development version of CSDP, then you can obtain a copy by first installing the subversion tools on your system and then using the svn command:
  
-{{{
+```
 svn co https://projects.coin-or.org/svn/Csdp/trunk 
-}}}
+```
 
-There is also a [https://github.com/coin-or/Csdp github repository] that mirrors the subversion repository.  Since this github repository is only a mirror of the main repository, please do not submit pull requests through github.  
-
-CSDP depends on high-performance BLAS and LAPACK libraries.  I've written a [http://brian-borchers.blogspot.com/2017/06/using-blas-and-lapack-on-linux.html  blog posting about how to use BLAS and LAPACK on Linux].
+CSDP depends on high-performance BLAS and LAPACK libraries.  I've written a [blog posting about how use BLAS and LAPACK on Linux](http://brian-borchers.blogspot.com/2017/06/using-blas-and-lapack-on-linux.html)
 
 Associated with the project is the [http://list.coin-or.org/mailman/listinfo/csdp CSDP mailing list]
 for general discussion of CSDP and the 
