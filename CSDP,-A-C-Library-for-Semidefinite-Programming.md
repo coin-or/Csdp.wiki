@@ -4,7 +4,7 @@ CSDP is a library of routines that implements a predictor corrector variant of t
 
 Detailed descriptions of CSDP and its parallel version can be found in the following papers.  
  
- * B. Borchers.  [CSDP, A C Library For Semidefinite Programming.(http://dx.doi.org/10.1080/10556789908805765)  Optimization Methods and Software 11(1):613-623, 1999.  [Preprint](http://euler.nmt.edu/~brian/csdppaper.pdf)
+ * B. Borchers.  [CSDP, A C Library For Semidefinite Programming.]http://dx.doi.org/10.1080/10556789908805765)  Optimization Methods and Software 11(1):613-623, 1999.  [Preprint](http://euler.nmt.edu/~brian/csdppaper.pdf)
 
  * B. Borchers.  [CSDP 2.3 User's Guide](http://dx.doi.org/10.1080/10556789908805764) Optimization Methods and Software 11(1):597-611, 1999.  [Preprint](http://euler.nmt.edu/~brian/csdpuser23.pdf) 
 
