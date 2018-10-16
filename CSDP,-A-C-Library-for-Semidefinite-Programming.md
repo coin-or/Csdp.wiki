@@ -8,7 +8,7 @@ Detailed descriptions of CSDP and its parallel version can be found in the follo
 
  * B. Borchers.  [CSDP 2.3 User's Guide](http://dx.doi.org/10.1080/10556789908805764) Optimization Methods and Software 11(1):597-611, 1999.  [Preprint](http://euler.nmt.edu/~brian/csdpuser23.pdf) 
 
- * B. Borchers and J. G. Young.  [Implementation of a primal-dual method of a primal-dual method for SDP on a shared memory parallel architecture](http://dx.doi.org/10.1007/s10589-007-9030-3) Computational Optimization and Applications 37(3):355-369, 2007.  [Preprint]http://euler.nmt.edu/~brian/csdpparimp.pdf)
+ * B. Borchers and J. G. Young.  [Implementation of a primal-dual method of a primal-dual method for SDP on a shared memory parallel architecture](http://dx.doi.org/10.1007/s10589-007-9030-3) Computational Optimization and Applications 37(3):355-369, 2007.  [Preprint](http://euler.nmt.edu/~brian/csdpparimp.pdf)
 
 CSDP has been used as an SDP solver within a number of other research projects.  A 
 [wiki:CSDPUsed list of publications in which CSDP has been used] is available.  
