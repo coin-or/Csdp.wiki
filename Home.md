@@ -25,18 +25,18 @@ The most recent stable version of CSDP is 6.2.0.  Precompiled binary version of 
 
 Please contact the author, [borchers@nmt.edu](mailto:borchers@nmt.edu), if you need a binary version for some other computer architecture/OS.
 
-You can obtain a copy of the source code by downloading a 
-[compressed tar archive](https://github.com/coin-or/Csdp/archive/releases/6.2.0.tar.gz) 
+You can obtain a copy of the source code of version 6.2.0 by downloading a 
+[compressed tar archive](https://github.com/coin-or/Csdp/archive/releases/6.2.0.tar.gz)
 Instructions for building and installing CSDP can be found in the INSTALL file in the top-level Csdp directory.  
 
 If you want to access the most recent development version of CSDP, then you can obtain a copy by first installing the subversion tools on your system and then using the svn command:
  
 ```
-svn co https://projects.coin-or.org/svn/Csdp/trunk 
+git https://github.com/coin-or/Csdp.git
 ```
 
 CSDP depends on high-performance BLAS and LAPACK libraries.  I've written a [blog posting about how use BLAS and LAPACK on Linux](http://brian-borchers.blogspot.com/2017/06/using-blas-and-lapack-on-linux.html)
-
+https://github.com/coin-or/Csdp.git
 Associated with the project is the [http://list.coin-or.org/mailman/listinfo/csdp CSDP mailing list]
 for general discussion of CSDP and the 
 [http://list.coin-or.org/mailman/listinfo/csdp-tickets CSDP tickets mailing list] for tracking bug reports.
