@@ -19,11 +19,11 @@ The current version of the [CSDP User's Guide](https://projects.coin-or.org/Csdp
   
 The most recent stable version of CSDP is 6.2.0.  Precompiled binary version of CSDP for Windows and Linux are available:
 
- * [CSDP 6.2.0 for 64 bit Windows 7, 8, 10](http://www.coin-or.org/download/binary/Csdp/csdp6.2.0win64.zip)
+ * [CSDP 6.2.0 for 64 bit Windows 7, 8, 10](https://github.com/coin-or/Csdp/files/2485584/csdp6.2.0win64.zip)
 
- * [CSDP 6.2.0 for x86_64 Linux](http://www.coin-or.org/download/binary/Csdp/csdp6.2.0linuxx86_64.tgz) 
+ * [CSDP 6.2.0 for x86_64 Linux](https://github.com/coin-or/Csdp/releases/download/releases%2F6.2.0/csdp6.2.0linuxx86_64.tgz) 
 
-Please contact the author, [borchers@nmt.edu,](mailto:borchers@nmt.edu) if you need a binary version for some other computer architecture/OS.
+Please contact the author, [borchers@nmt.edu](mailto:borchers@nmt.edu), if you need a binary version for some other computer architecture/OS.
 
 You can obtain a copy of the source code by downloading a 
 [compressed tar archive](https://github.com/coin-or/Csdp/archive/releases/6.2.0.tar.gz) 
