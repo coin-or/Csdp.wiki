@@ -32,17 +32,12 @@ Instructions for building and installing CSDP can be found in the INSTALL file i
 If you want to access the most recent development version of CSDP, then you can obtain a copy by first installing the subversion tools on your system and then using the svn command:
  
 ```
-git https://github.com/coin-or/Csdp.git
+git clone https://github.com/coin-or/Csdp.git
 ```
 
-CSDP depends on high-performance BLAS and LAPACK libraries.  I've written a [blog posting about how use BLAS and LAPACK on Linux](http://brian-borchers.blogspot.com/2017/06/using-blas-and-lapack-on-linux.html)
-https://github.com/coin-or/Csdp.git
-Associated with the project is the [http://list.coin-or.org/mailman/listinfo/csdp CSDP mailing list]
-for general discussion of CSDP and the 
-[http://list.coin-or.org/mailman/listinfo/csdp-tickets CSDP tickets mailing list] for tracking bug reports.
-If you would like to submit a ticket, you must first [https://projects.coin-or.org/Csdp/register register with TRAC].  
+CSDP depends on high-performance BLAS and LAPACK libraries.  I've written a [blog posting about how to use BLAS and LAPACK on Linux](http://brian-borchers.blogspot.com/2017/06/using-blas-and-lapack-on-linux.html)
 
-If you have questions about this web site or the code, please contact the [author](mailto:borchers@nmt.edu author).
+Associated with the project is a [Google Group for discussion of the use of CSDP](https://groups.google.com/d/forum/coin-csdp/) Or, you can contact the author by email [borchers@nmt.edu](mailto:borchers@nmt.edu).
 
 Several software packages have built on CSDP or interfaced CSDP to other programming languages:
 
