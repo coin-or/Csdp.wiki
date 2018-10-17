@@ -15,7 +15,7 @@ CSDP has been used as an SDP solver within a number of other research projects. 
 
 The [SDPLIB](http://euler.nmt.edu/~brian/sdplib/) collection of test problems in semidefinite programming can be used to test your installation of CSDP.
 
-The current version of the [CSDP User's Guide](https://projects.coin-or.org/Csdp/attachment/wiki/WikiStart/csdpuser.pdf) is also available.
+The current version of the [CSDP User's Guide](https://github.com/coin-or/Csdp/files/2485526/csdpuser.pdf) is also available.
   
 The most recent stable version of CSDP is 6.2.0.  Precompiled binary version of CSDP for Windows and Linux are available:
 
@@ -29,7 +29,7 @@ You can obtain a copy of the source code of version 6.2.0 by downloading a
 [compressed tar archive](https://github.com/coin-or/Csdp/archive/releases/6.2.0.tar.gz)
 Instructions for building and installing CSDP can be found in the INSTALL file in the top-level Csdp directory.  
 
-If you want to access the most recent development version of CSDP, then you can obtain a copy by first installing the subversion tools on your system and then using the svn command:
+If you want to access the most recent development version of CSDP, then you can obtain a copy by first installing the git tools on your system and then using the git command:
  
 ```
 git clone https://github.com/coin-or/Csdp.git
@@ -43,7 +43,7 @@ Several software packages have built on CSDP or interfaced CSDP to other program
 
 Ivan D. Ivanov at TU Delft has also modified an earlier version of CSDP for use on a distributed memory system.  His version of CSDP is available at [http://lyrawww.uvt.nl/~edeklerk/PCSDP/]http://lyrawww.uvt.nl/~edeklerk/PCSDP/).
 
-Hector Corrada Bravo has developed [an interface between R and CSDP](http://cran.r-project.org/web/packages/Rcsdp/index.html an interface between R and CSDP).
+Hector Corrada Bravo has developed [an interface between R and CSDP](http://cran.r-project.org/web/packages/Rcsdp/index.html).
 
 Benjamin Kern is developing a [Python interface to CSDP](http://ifatwww.et.uni-magdeburg.de/syst/about_us/people/kern/index.shtml).
 
