@@ -41,7 +41,7 @@ Associated with the project is a [Google Group for discussion of the use of CSDP
 
 Several software packages have built on CSDP or interfaced CSDP to other programming languages:
 
-Ivan D. Ivanov at TU Delft has also modified an earlier version of CSDP for use on a distributed memory system.  His version of CSDP is available at [http://lyrawww.uvt.nl/~edeklerk/PCSDP/]http://lyrawww.uvt.nl/~edeklerk/PCSDP/).
+Ivan D. Ivanov at TU Delft has also modified an earlier version of CSDP for use on a distributed memory system.  His version of CSDP is available at [http://lyrawww.uvt.nl/~edeklerk/PCSDP/](http://lyrawww.uvt.nl/~edeklerk/PCSDP/).
 
 Hector Corrada Bravo has developed [an interface between R and CSDP](http://cran.r-project.org/web/packages/Rcsdp/index.html).
 
