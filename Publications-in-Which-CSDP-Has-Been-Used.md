@@ -162,6 +162,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * G. Gruber and F. Rendl.  [Computational Experience with Stable Set Relaxations](http://dx.doi.org/10.1137/S1052623401394092).  SIAM Journal on Optimization 13:1014-1028, 2003.
 
+ * A. Grzesik, P. Hu, and J. Volec. [Minimum Number of Edges That Occur in Odd Cycles](https://doi.org/10.1016/j.jctb.2018.12.003). Journal of Combinatorial Theory, Series B, December 14, 2018. https://doi.org/10.1016/j.jctb.2018.12.003.
+
  * N. Gvozdenovic, M. Laurent, and F. Vallentin.  [Block-diagonal Semidefinite Programming Hierarchies for 0/1 Programming](http://dx.doi.org/10.1016/j.orl.2008.10.003).  Operations Research Letters 37:27-31, 2009. [Preprint](http://arxiv.org/pdf/0712.3079).
 
  * W. W. Hager, D. T. Phan, and H. Zhang.  [An exact algorithm for graph partitioning](http://dx.doi.org/10.1007/s10107-011-0503-x).  Mathematical Programming 137:531-556, 2013.  
