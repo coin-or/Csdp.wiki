@@ -119,6 +119,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
  * D. Feng, C. Germain, and T. Glatard [Efficient Distributed Mnitoring with Active Collaborative Prediction](http://dx.doi.org/10.1016/j.future.2013.06.001).  Future Generation Computing Systems 29:2272-2283, 2013. 
 
  * D. Feng and C. Germain.  [Fault Monitoring with Sequential Matrix Factorization](http://dx.doi.org/10.1145/2797141).  ACM Transactions on Autonomous and Adaptive Systems, 10(3):376-383, 2015.
+
+ * F. M. de Oliveira Filho and F. Vallentin.  [Computing Upper Bounds for the Packing Density of Congruent Copies of a Convex Body](https://doi.org/10.1007/978-3-662-57413-3_7) In New Trends in Intuitive Geometry, edited by Gergely Ambrus, Imre Bárány, Károly J. Böröczky, Gábor Fejes Tóth, and János Pach, 155–88. Bolyai Society Mathematical Studies. Berlin, Heidelberg: Springer Berlin Heidelberg, 2018. 
  
  * F. Flehmig and W. Marquardt.  [Inference of Multi-Variable Trends in Unmeasured Process Quantities](http://dx.doi.org/10.1016/j.jprocont.2007.08.004).  Journal of Process Control 18:491-503, 2008.
 
