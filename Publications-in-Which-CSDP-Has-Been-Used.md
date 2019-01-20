@@ -351,6 +351,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * K. Q. Weinberger and L. K. Saul.  [Unsupervised Learning of Image Manifolds by Semidefinite Programming](http://dx.doi.org/10.1007/s11263-005-4939-z).  International Journal of Computer Vision 70(1):77-90, 2006. [Preprint](http://repository.upenn.edu/cgi/viewcontent.cgi?article=1000&context=cis_papers).
 
+ * R. Wellman.  [Optimum Contribution Selection for Animal Breeding and Conservation: The R Package OptiSel](https://doi.org10.1186/s12859-018-2450-5/).   BMC Bioinformatics 20:25, 2019. 
+
  * C. W. Wu.  [On a Matrix Inequality and its Application to the Synchronization in Coupled Chaotic Systems](http://dx.doi.org/10.1007/3-540-30636-6_31).  In İ. C. Göknar and L. Sevgi (eds.), [Complex Computing-Networks, Springer Proceedings in Physics Volume 104](http://dx.doi.org/10.1007/3-540-30636-6), Springer, pages 279-287, 2006.
 
  * B. Xue, Z. She, and A. Easwaran.  [Underapproximating Backward Reachable Sets by Semialgebraic Sets](http://dx.doi.org/10.1109/TAC.2017.2694351).  IEEE Transactions on Automatic Control 62(10):5185-5197, 2017.
