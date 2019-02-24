@@ -176,6 +176,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * V. Hähnke, M. Rupp, A. Hartmann, and G. Schneider. [Pharmacophore Alignment Search Tool (PhAST): Significance Assessment of Chemical Similarity](http://dx.doi.org/10.1002/minf.201300021).  Molecular Informatics, 32:625-646, 2013.
 
+ * J. Harrison.  [Verifying Nonlinear Real Formulas Via Sums of Squares](http://dx.doi.org/10.1007/978-3-540-74591-4_9) In In: Schneider K., Brandt J. (eds) Theorem Proving in Higher Order Logics. TPHOLs 2007. Lecture Notes in Computer Science, vol 4732. Springer, 2007.
 
  * J. Heller and T. Pajdlaa.  [GpoSolver: a Matlab/C++ toolbox for global polynomial optimization](http://dx.doi.org/10.1080/10556788.2015.1121489). Optimization Methods and Software 31(2):405-434, 2016.
 
@@ -369,9 +370,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * B. Yu, K. Yuan, D. Ding, and D. Z. Pan.  [Layout Decomposition for Triple Patterning Lithography](http://dx.doi.org/10.1109/TCAD.2014.2387840).  IEEE Transactions on Computer-Aided Design of Integerated  Circuits and Systems, 34(3):433-446, 2015.
 
-
-
-S. Zarbafian, M. Moghadasi, A. Roshandelpoor, F. Nan, K. Li, P. Vakli, S. Vajda, D. Kozakov, and I. Ch. Paschalidis. [Protein Docking Refinement by Convex Underestimation in the Low-Dimensional Subspace of Encounter Complexes](https://doi.org/10.1038/s41598-018-23982-3). Scientific Reports 8 (1): 5896, 2018. 
+ * S. Zarbafian, M. Moghadasi, A. Roshandelpoor, F. Nan, K. Li, P. Vakli, S. Vajda, D. Kozakov, and I. Ch. Paschalidis. [Protein Docking Refinement by Convex Underestimation in the Low-Dimensional Subspace of Encounter Complexes](https://doi.org/10.1038/s41598-018-23982-3). Scientific Reports 8 (1): 5896, 2018. 
  
  * X. Zeng.  [Inner Product Laplacian Embedding Based on Semidefinite Programming](http://dx.doi.org/10.4236/jsip.2011.23027).  Journal of Signal and Information Processing 2:196-204, 2011.
 
