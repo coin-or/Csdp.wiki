@@ -96,7 +96,9 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * J. Cummings, D. Dral, F. Pfender, K. Sperfeld, A. Treglown, and M. Young.  [Monochromatic Triangles in Three-Coloured Graphs](http://dx.doi.org/10.1016/j.jctb.2013.05.002).  Journal of Combinatorial Thoery Series B 103(4):489-503, 2013. 
 
- * L. Dai and B. Xia.  [Smaller SDP for SOS Decomposition](http://dx.doi.org/10.1007/s10898-015-0300-9).  Journal of Global Optimization 63:343-361, 2015.    
+ * L. Dai and B. Xia.  [Smaller SDP for SOS Decomposition](http://dx.doi.org/10.1007/s10898-015-0300-9).  Journal of Global Optimization 63:343-361, 2015.  
+
+ * W. Damm, A. Mikschl, J. Oehlerking, E-R Oldergo, J. Pang, A. Platzer,M. Segelken, and B Wirtz.  [Automating Verification of Cooperation, Control, and Design in Traffic Applications](http://dx.doi.org/10.1007/978-3-540-75221-9_6) In: Formal Methods and Hybrid Real-Time Systems, p 115-169, 2007.
 
  * T. A. Davis, Y. C. Shin, and B. Yao.  Observer-Based Adaptive Robust Control of Friction Stir Welding Axial Force.  In Proceedings of the 2010 IEEE/ASME International Conference on Advanced Intelligent Mechatronics, pages 1162-1167, 2010.  [Reprint](https://engineering.purdue.edu/~byao/Papers/AIM2010_Observer-Based%20Adaptive%20Robust%20Control%20of%20Friction%20Stir%20Welding%20Axial%20Force.pdf).
 
