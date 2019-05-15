@@ -90,9 +90,11 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * K. K. H. Cheung.  [Computation of the Lasserre Ranks of Some Polytopes](http://dx.doi.org/10.1287/moor.1060.0212).  Mathematics of Operations Research 32(1):88-94, 2007. 
 
- * H. Cohn and J. Woo.  [Three-point bounds for energy minimization](http://dx.doi.org/10.1090/S0894-0347-2012-00737-1).  Journal of the American Mathematical Socoeity 25:929-958, 2012.  
+ * H. Cohn and J. Woo.  [Three-point bounds for energy minimization](http://dx.doi.org/10.1090/S0894-0347-2012-00737-1).  Journal of the American Mathematical Society 25:929-958, 2012.  
 
- * J. Cong and B. Liu.  [A metric for layout-friendly microarchitecture optimization in high-level synthesis](http://dx.doi.org/10.1145/2228360.2228587). In DAC '12 Proceedings of the 49th Annual Design Automation Conference. Pages 1239-1244, 2012.    
+ * J. Cong and B. Liu.  [A metric for layout-friendly microarchitecture optimization in high-level synthesis](http://dx.doi.org/10.1145/2228360.2228587). In DAC '12 Proceedings of the 49th Annual Design Automation Conference. Pages 1239-1244, 2012. 
+
+ * L. N. Coregliano, R. F. Parente, and C. M. Sato.  [On the Maximum Density of Fixed Strongly Connected Subtournaments](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v26i1p44), Electronic Journal of Combinatorics, 26(1):44, 2019.
 
  * J. Cummings, D. Dral, F. Pfender, K. Sperfeld, A. Treglown, and M. Young.  [Monochromatic Triangles in Three-Coloured Graphs](http://dx.doi.org/10.1016/j.jctb.2013.05.002).  Journal of Combinatorial Thoery Series B 103(4):489-503, 2013. 
 
