@@ -110,7 +110,9 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * H. Dong.  [Symmetric Tensor Approximation Hierarchies for the Completely Positive Cone](http://dx.doi.org/10.1137/100813816).  SIAM Journal on Optimization, 23:1850-1866, 2013.
 
- * S. Elloumi and A. Lambert. [ Global solution of non-convex quadratically constrained quadratic programs](http://dx.doi.org/10.1080/10556788.2017.1350675).  To Appear In Optimization Methods & Software.
+ * H. Dong and J. Linderoth.  [On valid inequalities for quadratic programming with continuous variables and binary indicators](http://dx.doi.org/10.1007/978-3-642-36694-9_15). International Conference on Integer Programming and Combinatorial Optimization. Springer, 2013.
+
+ * S. Elloumi and A. Lambert. [ Global solution of non-convex quadratically constrained quadratic programs](http://dx.doi.org/10.1080/10556788.2017.1350675).  Optimization Methods & Software 34(1):98-114, 2019.
 
  * E. Martin-Dorel and P. Roux [A reflexive tactic for polynomial positivity using numerical solvers and floating-point computations](https://doi.org/10.1145/3018610.3018622).  CPP 2017 Proceedings of the 6th ACM SIGPLAN Conference on Certified Programs and Proofs, p. 90-99, 2017. 
 
@@ -136,7 +138,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * L. Galli and  A. N. Letchford [A compact variant of the QCR method for quadratically constrained quadratic 0–1 programs](http://dx.doi.org/10.1007/s11590-013-0676-8).  Optimization Letters 8:1213-1224, 2014.
 
- * L. Galli and A. N. Letchford [On the Lovász theta function and some variants](http://dx.doi.org/10.1016/j.disopt.2017.04.001). To Appear in Discrete Optimization, 2017.
+ * L. Galli and A. N. Letchford [On the Lovász theta function and some variants](http://dx.doi.org/10.1016/j.disopt.2017.04.001). Discrete Optimization 25:159-174, 2017.
 
  * M. Garraffa, F. Della Croce, and F. Salassa.  [An exact semidefinite programming approach for the max-mean dispersion problem](http://dx.doi.org/10.1007/s10878-016-0065-1).  Journal of Combinatorial Optimization 34(1):71-93, 2017.
 
