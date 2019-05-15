@@ -254,7 +254,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * Y. J. Liu, T. Chen, Y. Yao.  [Nonlinear process monitoring and fault isolation using extended maximum variance unfolding](http://dx.doi.org/10.1016/j.jprocont.2014.04.004).  Journal of Process Control, 24(6):880-891, 2014.
 
- * G. Liuzzi, M. Locatelli, and V. Piccialli.  [A new branch-and-bound algorithm for standard quadratic programming problems](http://dx.doi.org/10.1080/10556788.2017.1341504). To Appear in Optimization Methods & Software, 2017.
+ * G. Liuzzi, M. Locatelli, and V. Piccialli.  [A new branch-and-bound algorithm for standard quadratic programming problems](http://dx.doi.org/10.1080/10556788.2017.1341504). Optimization Methods & Software 34(1):79-97, 2019.
 
  * M. Locatelli.  [Improving upper bounds for the clique number by non-valid inequalities](http://dx.doi.org/10.1007/s10107-014-0771-3)  Mathematical Programming 150(2):511-525, 2015.
 
@@ -348,9 +348,9 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * Z. Wang, X. Sun, L. Sun, and Y. Huang. [Semisupervised Kernel Marginal Fisher Analysis for Face Recognition](http://dx.doi.org/10.1155/2013/981840).  The Scientific World Journal.  981840, 2013.
 
- * C. Wei, J. Chen, and Z. Song.  [Developments of Two Supervised Maximum Variance Unfolding Algorithms for Process Classification](http://dx.doi.org/10.1016/j.chemolab.2016.09.009).  To appear in Chemometrics and Intelligent Laboratory Systems, 2016.
+ * C. Wei, J. Chen, and Z. Song.  [Developments of Two Supervised Maximum Variance Unfolding Algorithms for Process Classification](http://dx.doi.org/10.1016/j.chemolab.2016.09.009).  Chemometrics and Intelligent Laboratory Systems 159:31-44, 2016.
 
- * C. Wei, J. Chen, and Z. Song.  [Multilevel MVU models with localized construction for monitoring processes with large scale data ](https://doi.org/10.1016/j.jprocont.2017.06.011).  To appear in Journal of Process Control, 2017.
+ * C. Wei, J. Chen, and Z. Song.  [Multilevel MVU models with localized construction for monitoring processes with large scale data ](https://doi.org/10.1016/j.jprocont.2017.06.011).  Journal of Process Control 67:176-196, 2018.
 
  * C. Wei, J. Chen, Z. Song, and C. I. Chen.  [ Soft Sensors of Nonlinear Industrial Processes Based on Self-Learning Kernel Regression Model](https://dx.doi.org/10.1109/ASCC.2017.8287444). In 2017 11th Asian Control Conference (ASCC), 1783–88. 2017.
 
