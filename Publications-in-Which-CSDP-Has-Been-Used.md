@@ -1,6 +1,6 @@
 CSDP has been used by a number of researchers to solve SDP problems arising in their research projects.  The following list of references includes only published papers in which CSDP has been used to solve SDP problems as opposed to papers that simply cite CSDP as an example of a software package for solving SDP's.  I've linked to the published version of the paper using the Digital Object Identifier (DOI).  A subscription may be required to access the actual paper.  Where possible I've also included links to freely available preprints of the papers.  Please [mailto:borchers@nmt.edu email] any additions or corrections.   
 
- * P. Adasme and A. Lisser [A Computational Study for Bilevel Quadratic Programs using Semidefinite Relaxations](http://dx.doi.org/10.1016/j.ejor.2016.01.020)  To Appear in European Journal of Operational Research, 2016.
+ * P. Adasme and A. Lisser [A Computational Study for Bilevel Quadratic Programs using Semidefinite Relaxations](http://dx.doi.org/10.1016/j.ejor.2016.01.020)  European Journal of Operational Research 254(1):9-18, 2016.
 
  * P. Adasme and A. Lisser [Stochastic and semidefinite optimization for scheduling in orthogonal frequency division multiple access networks](http://dx.doi.org/10.1007/s10951-013-0333-1).  Journal of Scheduling, 17: 445-469, 2014.  
 
@@ -156,9 +156,9 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * R. Glebov, D. Kral, and J. Volec.  [A Problem of Erdos and Sos on 3-Graphs](http://dx.doi.org/10.1007/978-88-7642-475-5_1).  The Seventh European Conference on Combinatorics, Graph Theory and Applications.  CRM Series Volume 16,  pages 3-8, 2013.
 
-  * R. Glebov, D. Kral, and J. Volec.  [ A problem of Erdos and Sos on 3-Graphs](http://dx.doi.org/10.1007/s11856-015-1267-4).  To appear in Israel Journal of Mathematics, 2015.
+  * R. Glebov, D. Kral, and J. Volec.  [ A problem of Erdos and Sos on 3-Graphs](http://dx.doi.org/10.1007/s11856-015-1267-4).  Israel Journal of Mathematics, 211(1):349-366, 2016.
 
- * X. Goaoc, A. Hubard, R. de Joannis de Verclos, J-S Sereni, and J. Volec. [Limits of Order Types](http://dx.doi.org/10.4230/LIPIcs.SOCG.2015.300).  In Proceedings of the 31st International Symposium on Computational Geometry , p 300--314, 2015.  
+ * X. Goaoc, A. Hubard, R. de Joannis de Verclos, J-S Sereni, and J. Volec. [Limits of Order Types](http://dx.doi.org/10.4230/LIPIcs.SOCG.2015.300).  In Proceedings of the 31st International Symposium on Computational Geometry, p 300--314, 2015.  
 
  * J. Goldberger and A. Leshem.  [MIMO Detection for High-Order QAM Based on a Gaussian Tree Approximation](http://dx.doi.org/10.1109/TIT.2011.2159037).  IEEE Transactions on Information Theory 57(8):4973-4982, 2011.
 
