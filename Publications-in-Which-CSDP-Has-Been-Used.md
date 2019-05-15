@@ -74,7 +74,9 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * M. Bruglieri, F. Maffioli, and M. Ehrgott.  [Cardinality Constrained Minimum Cut Problems: Complexity and Algorithms](http://dx.doi.org/10.1016/S0166-218X(03)00358-5). Discrete Applied Mathematics 137(3):311-341, 2004.
  
- * C. Bucheim, M. De Santis, L. Palagi, and M. Piacentini. [An Exact Algorithm for Nonconvex Quadratic Integer Minimization Using Ellipsoidal Relaxations](http://dx.doi.org/10.1137/120878495).   SIAM Journal on Optimization 23:1867-1889, 2013.  
+ * C. Buchheim, M. Montenegro, and A. Wiegele.  [SDP-based branch-and-bound for non-convex quadratic integer optimization](http://dx.doi.org/10.1007%2Fs10898-018-0717-z).  Journal of Global Optimization 73(3):485-514, 2019.
+
+ * C. Buchheim, M. De Santis, L. Palagi, and M. Piacentini. [An Exact Algorithm for Nonconvex Quadratic Integer Minimization Using Ellipsoidal Relaxations](http://dx.doi.org/10.1137/120878495).   SIAM Journal on Optimization 23:1867-1889, 2013.  
 
  * C. Buchheim and A. Wiegele.  [Semidefinite relaxations for non-convex quadratic mixed-integer programming](http://dx.doi.org/10.1007/s10107-012-0534-y).  Mathematical Programming 141:435-452, 2013.
 
