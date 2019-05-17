@@ -24,6 +24,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * C. K. Anand, A. D. Bain, and A. Sharma.  [Optimized Sampling Patterns for Multidimensional T2 Experiments](http://dx.doi.org/10.1016/j.jmr.2008.12.005).  Journal of Magnetic Resonance 197:63-70, 2009.
 
+ * M. F. Anjos, B. Ghaddar, L. Hupp, F. Liers, and A. Wiegele.  [Solving k-way graph partitioning problems to optimality: The impact of semidefinite relaxations and the bundle method](http://dx.doi.org/10.1007/978-3-642-38189-8_15). In Facets of combinatorial optimization, pages 355-386. Springer Verlag. Berlin 2013.
+
  * M. F. Anjos and A. Vannelli. [On the Computational Performance of a Semidefinite Programming Approach to Single Row Layout Problems](http://dx.doi.org/10.1007/3-540-32539-5_44).  In Operations Research Proceedings 2005, pages 277-282.  Springer Verlag.  Berlin, 2005.  
 
  * M. F. Anjos and A. Vannelli.  [Computing Globally Optimal Solutions for Single-Row Layout Problems Using Semidefinite Programming and Cutting Planes](http://dx.doi.org/10.1287/ijoc.1080.0270).  INFORMS Journal on Computing 20(4):611-617, 2008.  [Preprint](http://www.optimization-online.org/DB_FILE/2008/01/1892.pdf).
