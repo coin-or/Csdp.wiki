@@ -156,6 +156,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * B. Ghaddar, M. Anjos, and F. Liers.  [A Branch-and-Cut Algorithm Based On Semidefinite Programming for the Minimum k-Partition Problem](http://dx.doi.org/10.1007/s10479-008-0481-4).  Annals of Operations Research 188:155-174, 2011.  [Preprint](http://www.optimization-online.org/DB_FILE/2007/07/1736.pdf).
 
+ * K. Ghorbal, E. Goubault, and S. Putot.  [The Zonotope Abstract Domain Taylor1+](http://dx.doi.org/10.1007/978-3-642-02658-4_47).  International Conference on Computer Aided Verification, page 627-633. Springer, 2009.
+
  * P. R. A. Gilz, M. Joldes, C. Louembet, and F. Camps.  [Model Predictive Control for Rendezvous Hovering Phases Based on a Novel Description of Constrained Trajectories](https://doi.org/10.1016/j.ifacol.2017.08.1367). IFAC-PapersOnline 50:7229–7234, 2017.
 
  * R. Glebov, D. Kral, and J. Volec.  [A Problem of Erdos and Sos on 3-Graphs](http://dx.doi.org/10.1007/978-88-7642-475-5_1).  The Seventh European Conference on Combinatorics, Graph Theory and Applications.  CRM Series Volume 16,  pages 3-8, 2013.
