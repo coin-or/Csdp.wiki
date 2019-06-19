@@ -38,6 +38,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * M. Ansariola, M. Megraw, and D. Koslicki.  [IndeCut evaluates performance of network motif discovery algorithms](https://doi.org/10.1093/bioinformatics/btx798). Bioinformatics 34(9):1514-1521, 2017. 
 
+ * P. R. Arantes-Gilz, M. Joldes, C. Louembet, and F. Camps. [Stable Model Predictive Strategy for Rendezvous Hovering Phases Allowing for Control Saturation](https://doi.org/10.2514/1.G003558) To appear in Journal of Guidance, Control, and Dynamics, 2019.
+
  * S. Ba, B.C. Chatterjee, and E. Oki. [Performance of route partitioning scheme for hitless defragmentation in elastic optical networks](https://doi.org/10.1109/ICCNC.2017.7876160).  In  2017 International Conference on Computing, Networking and Communications (ICNC), 2017. 
 
  * R. Baber and J. Talbot.  [New Turan Densities For 3-Graphs](http://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i2p22).  Electronic Journal of Combinatorics 19(2), #P22, 2012.  
