@@ -246,6 +246,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * H. Li, M.C. Robini, F. Yang, I. Magnin, and Y. Zhu.  [Cardiac Fiber Unfolding by Semidefinite Programming](http://dx.doi.org/10.1109/TBME.2014.2360797).  IEEE Transactions on Biomedical Engineering, 62:582-592, 2014.
 
+ * H. Li, M. Robini, Z. Zhou, W. Tang, and Y. Zhu.  [Nasal Mesh Unfolding – An Approach to Obtaining 2-D Skin Templates from 3-D Nose Models](https://dx.doi.org/10.1007/978-3-030-00928-1_19). In Medical Image Computing and Computer Assisted Intervention – MICCAI 2018, edited by Alejandro F. Frangi, Julia A. Schnabel, Christos Davatzikos, Carlos Alberola-López, and Gabor Fichtinger, 163–70. Lecture Notes in Computer Science. Springer International Publishing, 2018.
+
  * M. Li, H. Xi, and Y. Sun. [Feature Extraction and Visualization of MI-EEG with L-MVU Algorithm](https://doi.org/10.1007/978-981-10-9023-3_151). In World Congress on Medical Physics and Biomedical Engineering 2018, edited by Lenka Lhotska, Lucie Sukupova, Igor Lacković, and Geoffrey S. Ibbott, 68/3:835–39. Singapore: Springer Singapore, 2019. 
 
  * Z. Li, J. Liu, and X. Tang.  [Pairwise Constraint Propagation by Semidefinite Programming for Semi-Supervised Classification](http://icml2008.cs.helsinki.fi/papers/145.pdf).  In Proceedings of the 25th International Conference on Machine Learning 576-583, 2008.  
