@@ -298,7 +298,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * F. Nan, M. Moghadasi, P. Vakili, S. Vaqjda, D. Kozakov, and I. Ch. Paschalidis.  [A Subspace Semi-definite Programming-Based Underestimation (SSDU) Method for Stochastic Global Optimization in Protein Docking](http://dx.doi.org/10.1109/CDC.2014.7040111).  53rd IEEE Conference on Decision and Control, 4623-4628, 2014.
 
- * J. Neto and W. Ben-Ameur.  [On Fractional Cut Covers](https://dx.doi.org/10.1016/j.dam.2019.03.020).  To appear in Discrete Applied Mathematics, 2019.
+ * J. Neto and W. Ben-Ameur.  [On Fractional Cut Covers](https://dx.doi.org/10.1016/j.dam.2019.03.020).  Discrete Applied Mathematics, 265:168-181, 2019.
 
  * I. Nowak.  [A New Semidefinite Programming Bound for Indefinite Quadratic Forms Over a Simplex](http://dx.doi.org/10.1023/A:1008315627883). Journal of Global Optimization 14(4):357-364, 1999.
 
