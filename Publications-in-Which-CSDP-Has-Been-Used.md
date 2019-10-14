@@ -240,6 +240,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
 * A. Kumagai.  [Extension of classical MDS to treat dissimilarities not satisfying axioms of distance](http://dx.doi.org/10.1007/s13160-013-0127-z).  Japan Journal of Industrial and Applied Mathematics, 31:111-124, 2014.  
 
+ * A. Kumagai.  [Spectral Dimensionality Reduction for Bregman Information](https://doi.org/10.1007/s41884-019-00023-0). Information Geometry, October 7, 2019. 
+
  * L. Létocart, M-C Plateau, and G. Plateau.  [An efficient hybrid heuristic method for the 0-1 exact k-item quadratic knapsack problem](http://dx.doi.org/10.1590/S0101-74382014000100005).    Pesquisa Operacional 34(1):49-72, 2014.
 
  * L. Létocart and A. Wiegele [Exact Solution Methods for the k-Item Quadratic Knapsack Problem](http://dx.doi.org/10.1007/978-3-319-45587-7_15). International Symposium on Combinatorial Optimization, 2016.
