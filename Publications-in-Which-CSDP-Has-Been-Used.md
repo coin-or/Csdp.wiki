@@ -122,7 +122,9 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * S. Elloumi and A. Lambert. [ Global solution of non-convex quadratically constrained quadratic programs](http://dx.doi.org/10.1080/10556788.2017.1350675).  Optimization Methods & Software 34(1):98-114, 2019.
 
- * E. Martin-Dorel and P. Roux [A reflexive tactic for polynomial positivity using numerical solvers and floating-point computations](https://doi.org/10.1145/3018610.3018622).  CPP 2017 Proceedings of the 6th ACM SIGPLAN Conference on Certified Programs and Proofs, p. 90-99, 2017. 
+ * S. Elloumi, A. Lambert, and A. Lazare.  [Semidefinite Programming Relaxtions Through Quadratic Reformulation for Box-Constrained Polynomial Optimization Problems](https://doi.org/10.1109/CoDIT.2019.8820690)   In 6th International Conference on Control, Decision and Information Technologies, 2019.
+
+ 
 
  * V. Falgas-Ravry and E. R. Vaughan. [Applications of the Semi-Definite Method to the Turan Density Problem for 3-Graphs](http://dx.doi.org/10.1017/S0963548312000508).  Combinatorics Probability & Computing 22(1):21-54, 2013. 
 
@@ -289,6 +291,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
  * J. Malick and F. Roupin.  [Solving k -cluster problems to optimality with semidefinite programming](http://dx.doi.org/10.1007/s10107-012-0604-1).  Mathematical Programming 136:279-300, 2012.  
 
  * J. Malick and F. Roupin.  [Numerical Study of Semidefinite Bounds for the k-cluster Problem](http://dx.doi.org/10.1016/j.endm.2010.05.051).  Electronic Notes in Discrete Mathematics 36(1):399-406, 2010.
+
+ * E. Martin-Dorel and P. Roux [A reflexive tactic for polynomial positivity using numerical solvers and floating-point computations](https://doi.org/10.1145/3018610.3018622).  CPP 2017 Proceedings of the 6th ACM SIGPLAN Conference on Certified Programs and Proofs, p. 90-99, 2017.
 
  * J. Modayil.  [Discovering Sensor Space: Constructing Spatial Embeddings That Explain Sensor Correlations](http://dx.doi.org/10.1109/DEVLRN.2010.5578854).  9th International Conference on Development and Learning, 120-125, 2010.  
 
