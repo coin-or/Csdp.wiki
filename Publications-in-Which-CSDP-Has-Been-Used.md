@@ -62,6 +62,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * S. Behrends, R. Hübner, A.Schöbel.[Norm bounds and underestimators for unconstrained polynomial integer minimization](https://doi.org/10.1007/s00186-017-0608-y).  Mathematical Methods of Operations Research, 87 (1):73-107, 2018.
 
+ * P. Bennet, A. Dudek, B. Lidicky, and O. Pikhurko.  [Minimizing the number of 5-cycles in graphs with given edge-density](https://doi.org/10.1017/S0963548319000257) To Appear in Combinatorics, Probability and Computing, 2020.
+
  * A. Billionnet, S. Elloumi, and A. Lambert. [Using a Conic Bundle Method to Accelerate Both Phases of a Quadratic Convex Reformulation](https://doi.org/10.1287/ijoc.2016.0731).  INFORMS Journal on Computing 29(2):318-331, 2017.
 
  * A. Billionnet, S. Elloumi, and A. Lambert.  [An Efficient Compact Quadratic Convex Reformulation for General Integer Quadratic Programs](http://dx.doi.org/10.1007/s10589-012-9474-y)  Computational Optimization and Applications 54:141-162, 2013.
