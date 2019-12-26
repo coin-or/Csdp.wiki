@@ -26,7 +26,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * M. F. Anjos, B. Ghaddar, L. Hupp, F. Liers, and A. Wiegele.  [Solving k-way graph partitioning problems to optimality: The impact of semidefinite relaxations and the bundle method](http://dx.doi.org/10.1007/978-3-642-38189-8_15). In Facets of combinatorial optimization, pages 355-386. Springer Verlag. Berlin 2013.
 
- * M. F. Anjos and J. Neto. [Spectral Bounds for Graph Partitioning with Prescribed Partition Sizes](https://doi.org/10.1016/j.dam.2019.06.007).  To appear in Discrete Applied Mathematics.
+ * M. F. Anjos and J. Neto. [Spectral Bounds for Graph Partitioning with Prescribed Partition Sizes](https://doi.org/10.1016/j.dam.2019.06.007).  Discrete Applied Mathematics 269:200-210, 2019.
 
  * M. F. Anjos and A. Vannelli. [On the Computational Performance of a Semidefinite Programming Approach to Single Row Layout Problems](http://dx.doi.org/10.1007/3-540-32539-5_44).  In Operations Research Proceedings 2005, pages 277-282.  Springer Verlag.  Berlin, 2005.  
 
