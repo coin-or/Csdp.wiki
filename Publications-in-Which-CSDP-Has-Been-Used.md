@@ -122,11 +122,11 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * H. Dong and J. Linderoth.  [On valid inequalities for quadratic programming with continuous variables and binary indicators](http://dx.doi.org/10.1007/978-3-642-36694-9_15). International Conference on Integer Programming and Combinatorial Optimization. Springer, 2013.
 
+ * E. Martin-Dorel and P. Roux.  [A reflexive tactic for polynomial positivity using numerical solvers and floating-point computations](https://doi.org/10.1145/3018610.3018622)  CPP 2017: Proceedings of the 6th ACM SIGPLAN Conference on Certified Programs and ProofsJanuary 2017 Pages 90-99, 2017.
+
  * S. Elloumi and A. Lambert. [ Global solution of non-convex quadratically constrained quadratic programs](http://dx.doi.org/10.1080/10556788.2017.1350675).  Optimization Methods & Software 34(1):98-114, 2019.
 
  * S. Elloumi, A. Lambert, and A. Lazare.  [Semidefinite Programming Relaxtions Through Quadratic Reformulation for Box-Constrained Polynomial Optimization Problems](https://doi.org/10.1109/CoDIT.2019.8820690)   In 6th International Conference on Control, Decision and Information Technologies, 2019.
-
- 
 
  * V. Falgas-Ravry and E. R. Vaughan. [Applications of the Semi-Definite Method to the Turan Density Problem for 3-Graphs](http://dx.doi.org/10.1017/S0963548312000508).  Combinatorics Probability & Computing 22(1):21-54, 2013. 
 
