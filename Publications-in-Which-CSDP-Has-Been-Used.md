@@ -124,6 +124,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * E. Martin-Dorel and P. Roux.  [A reflexive tactic for polynomial positivity using numerical solvers and floating-point computations](https://doi.org/10.1145/3018610.3018622)  CPP 2017: Proceedings of the 6th ACM SIGPLAN Conference on Certified Programs and ProofsJanuary 2017 Pages 90-99, 2017.
 
+ * S. Drury. [The Triangle Graph T6 Is Not SPN](https://journals.uwyo.edu/index.php/ela/article/download/5149/4977) Electronic Journal of Linear Algebra, 36:90=93, 2020.
+
  * S. Elloumi and A. Lambert. [ Global solution of non-convex quadratically constrained quadratic programs](http://dx.doi.org/10.1080/10556788.2017.1350675).  Optimization Methods & Software 34(1):98-114, 2019.
 
  * S. Elloumi, A. Lambert, and A. Lazare.  [Semidefinite Programming Relaxtions Through Quadratic Reformulation for Box-Constrained Polynomial Optimization Problems](https://doi.org/10.1109/CoDIT.2019.8820690)   In 6th International Conference on Control, Decision and Information Technologies, 2019.
