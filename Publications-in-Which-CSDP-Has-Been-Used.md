@@ -28,6 +28,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * M. F. Anjos and J. Neto. [Spectral Bounds for Graph Partitioning with Prescribed Partition Sizes](https://doi.org/10.1016/j.dam.2019.06.007).  Discrete Applied Mathematics 269:200-210, 2019.
 
+* M. F. Anjos and J. Neto.  [A Class of Spectral Bounds for Max k-Cut](https://doi.org/10.1016/j.dam.2019.10.002) Discrete Applied Mathematics 279:12-24, 2020.
+
  * M. F. Anjos and A. Vannelli. [On the Computational Performance of a Semidefinite Programming Approach to Single Row Layout Problems](http://dx.doi.org/10.1007/3-540-32539-5_44).  In Operations Research Proceedings 2005, pages 277-282.  Springer Verlag.  Berlin, 2005.  
 
  * M. F. Anjos and A. Vannelli.  [Computing Globally Optimal Solutions for Single-Row Layout Problems Using Semidefinite Programming and Cutting Planes](http://dx.doi.org/10.1287/ijoc.1080.0270).  INFORMS Journal on Computing 20(4):611-617, 2008.  [Preprint](http://www.optimization-online.org/DB_FILE/2008/01/1892.pdf).
