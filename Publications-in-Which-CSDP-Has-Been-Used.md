@@ -260,6 +260,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * M. Li, H. Xi, and Y. Sun. [Feature Extraction and Visualization of MI-EEG with L-MVU Algorithm](https://doi.org/10.1007/978-981-10-9023-3_151). In World Congress on Medical Physics and Biomedical Engineering 2018, edited by Lenka Lhotska, Lucie Sukupova, Igor Lacković, and Geoffrey S. Ibbott, 68/3:835–39. Singapore: Springer Singapore, 2019. 
 
+ * W. Li, Y. Ma, Q. Sun, Y. Lin, I. Jiang, B. Yu, and D. Z. Pan.  [OpenMPL: An Open Source Layout Decomposer](https://doi-org.nmt.idm.oclc.org/10.1109/ASICON47005.2019.8983622) IEEE 13th International Conference on ASIC, page 1-4, 2019.
+
  * Z. Li, J. Liu, and X. Tang.  [Pairwise Constraint Propagation by Semidefinite Programming for Semi-Supervised Classification](http://icml2008.cs.helsinki.fi/papers/145.pdf).  In Proceedings of the 25th International Conference on Machine Learning 576-583, 2008.  
 
  * Z. Li, J. Liu, and X. Tang. [Constrained Clustering via Spectral Regularization](http://dx.doi.org/10.1109/CVPR.2009.5206852).  IEEE Conference on Computer Visition and Pattern Recognition, 421-428, 2009.
