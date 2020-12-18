@@ -284,6 +284,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * M. Locatelli.  [Improving upper bounds for the clique number by non-valid inequalities](http://dx.doi.org/10.1007/s10107-014-0771-3)  Mathematical Programming 150(2):511-525, 2015.
 
+ * Y. Ma, W. Zhong, S. Hu, J-R Gao, J. Kuang, J. Miao, and B. Yu.  [A Unified Framework for Simultaneous Layout Decomposition and Mask Optimization](https://doi-org.nmt.idm.oclc.org/10.1109/TCAD.2020.2981457) IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems. 39(12):5069-5082, 2020.
+
  * H. van Maaren and L. van Norden.  [Sums of Squares, Satisfiability and Maximum Satisfiability](http://dx.doi.org/10.1007/11499107_22).  In Theory and Applications of Satisfiability Testing, Lecture Notes in Computer Science 3569:294-308, 2005.  	[Preprint](http://www.isa.ewi.tudelft.nl/~heule/publications/sum_of_squares.pdf).
 
  * H. van Maaren, L. van Norden, and M. H. H. Heule.  [Sums of Squares Based Approximation Algorithms for MAX-SAT](http://dx.doi.org/10.1016/j.dam.2007.08.036).  Discrete Applied Mathematics 156:1754-1779, 2008.  [Preprint](http://jsat.ewi.tudelft.nl/addendum/DAS0212R1.pdf).
