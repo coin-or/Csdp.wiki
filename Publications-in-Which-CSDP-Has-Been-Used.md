@@ -146,7 +146,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
  
  * F. Flehmig and W. Marquardt.  [Inference of Multi-Variable Trends in Unmeasured Process Quantities](http://dx.doi.org/10.1016/j.jprocont.2007.08.004).  Journal of Process Control 18:491-503, 2008.
 
- * J. M. Fry and M. Farhood. [A Comprehensive Analytical Tool for Control Validation of Fixed-Wing Unmanned Aircraft](https://doi.org/10.1109/TCST.2019.2923649). IEEE Transactions on Control Systems Technology, 1–17, 2019. 
+ * J. M. Fry and M. Farhood. [A Comprehensive Analytical Tool for Control Validation of Fixed-Wing Unmanned Aircraft](https://doi.org/10.1109/TCST.2019.2923649). IEEE Transactions on Control Systems Technology 28(5):1785-1801, 2020. 
 
  * R. Fuentes-Loyola and V. H. Quintanna.  [Medium Term Hydrothermal Coordination by Semidefinite Programming](http://dx.doi.org/10.1109/TPWRS.2003.811006).  IEEE Transactions on Power Systems 18(4):1515-1522, 2003.
 
