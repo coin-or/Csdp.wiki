@@ -312,6 +312,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * R. Muminovic, N. Werner, J. Pfeiffer, and R. King. [Drag Reduction of Two 2-D Bluff Bodies in a Tandem Arrangement Through Robust Model Predictive Control](http://dx.doi.org/10.2514/6.2010-4835). 5th Flow Control Conference, 2010.
 
+ * K. Nakahira and K. Kato.  [Simple Upper and Lower Bounds on the Ultimate Success Probability for Discriminating Arbitrary Finite-Dimensional Quantum Processes][https://doi.org/10.1103/PhysRevLett.126.200502] Physical Review Letters 126:200502, 2021.
+
  * F. Nan, M. Moghadasi, P. Vakili, S. Vaqjda, D. Kozakov, and I. Ch. Paschalidis.  [A Subspace Semi-definite Programming-Based Underestimation (SSDU) Method for Stochastic Global Optimization in Protein Docking](http://dx.doi.org/10.1109/CDC.2014.7040111).  53rd IEEE Conference on Decision and Control, 4623-4628, 2014.
 
  * J. Neto and W. Ben-Ameur.  [On Fractional Cut Covers](https://dx.doi.org/10.1016/j.dam.2019.03.020).  Discrete Applied Mathematics, 265:168-181, 2019.
