@@ -132,6 +132,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * S. Elloumi, A. Lambert, and A. Lazare.  [Semidefinite Programming Relaxtions Through Quadratic Reformulation for Box-Constrained Polynomial Optimization Problems](https://doi.org/10.1109/CoDIT.2019.8820690)   In 6th International Conference on Control, Decision and Information Technologies, 2019.
 
+ * S. Elloumi, A. Lambert, and A. Lazare.  [Solving Unconstrained 0-1 Polynomial Programs Through Quadratic Convex Reformulation](https://doi.org/10.1007/s10898-020-00972-2) Journal of Global Optimization 80.2:231.248, 2021.  
+
  * V. Falgas-Ravry and E. R. Vaughan. [Applications of the Semi-Definite Method to the Turan Density Problem for 3-Graphs](http://dx.doi.org/10.1017/S0963548312000508).  Combinatorics Probability & Computing 22(1):21-54, 2013. 
 
  * M. H. C. Fampa, W. A. X. Melo, and N. Maculan.  [Semidefinite Relaxation for Linear Programs With Equilibrium Constraints](http://dx.doi.org/10.1111/j.1475-3995.2012.00869.x).  International Transactions in Operational Research, 20:201-212, 2012. 
@@ -312,7 +314,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * R. Muminovic, N. Werner, J. Pfeiffer, and R. King. [Drag Reduction of Two 2-D Bluff Bodies in a Tandem Arrangement Through Robust Model Predictive Control](http://dx.doi.org/10.2514/6.2010-4835). 5th Flow Control Conference, 2010.
 
- * K. Nakahira and K. Kato.  [Simple Upper and Lower Bounds on the Ultimate Success Probability for Discriminating Arbitrary Finite-Dimensional Quantum Processes][https://doi.org/10.1103/PhysRevLett.126.200502] Physical Review Letters 126:200502, 2021.
+ * K. Nakahira and K. Kato.  [Simple Upper and Lower Bounds on the Ultimate Success Probability for Discriminating Arbitrary Finite-Dimensional Quantum Processes](https://doi.org/10.1103/PhysRevLett.126.200502). Physical Review Letters 126:200502, 2021.
 
  * F. Nan, M. Moghadasi, P. Vakili, S. Vaqjda, D. Kozakov, and I. Ch. Paschalidis.  [A Subspace Semi-definite Programming-Based Underestimation (SSDU) Method for Stochastic Global Optimization in Protein Docking](http://dx.doi.org/10.1109/CDC.2014.7040111).  53rd IEEE Conference on Decision and Control, 4623-4628, 2014.
 
