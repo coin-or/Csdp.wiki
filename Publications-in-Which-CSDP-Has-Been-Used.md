@@ -370,6 +370,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * N. Srebro, J. D. M. Rennie, and T. S. Jaakkola.  [Maximum-Margin Matrix Factorization](http://books.nips.cc/papers/files/nips17/NIPS2004_0588.pdf). In Advances in Neural Information Processing Systems 17, Proceedings of the 2004 Conference. Edited by Lawrence K. Saul, Yair Weiss and Léon Bottou.  pages 1329-1336, 2005.
 
+ * S. Szabo and B. Zavalnij.  [Estimating Clique Size via Discarding Subgraphs](https://doi.org/10.31449/inf.v45i2.3107).  Informatica 45:197-204, 2021.
+
  * P. L. Takouda, M. F. Anjos, and A. Vannelli.  [Global Lower Bounds for the VLSI Macrocell Floorplanning Problem using Semidefinite Optimization](http://doi.ieeecomputersociety.org/10.1109/IWSOC.2005.69).  In Proceedings. Fifth International Workshop on System-on-Chip for Real-Time Applications, pages 275-280, 2005.
 
  * C. Tantipathananandh and T. Y. Berger-Wolf.  [Finding Communities in Dynamic Social Networks](http://dx.doi.org/10.1109/ICDM.2011.67).  11th IEEE International Conference on Data Mining, 1236-1241, 2011.
