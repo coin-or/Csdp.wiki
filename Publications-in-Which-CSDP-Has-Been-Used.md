@@ -194,13 +194,13 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * A. Grzesik, P. Hu, and J. Volec. [Minimum Number of Edges That Occur in Odd Cycles](https://doi.org/10.1016/j.jctb.2018.12.003). Journal of Combinatorial Theory, Series B, December 14, 2018. https://doi.org/10.1016/j.jctb.2018.12.003.
 
+ * A. Grzesik, J. Lee, B. Lidicky, and J. Volec.  [On Tripartite Common Graphs]{https://doi.org/10.1017/S0963548322000074}.  Combinatorics, Probability and Computing, 1-17, 2020.
+
  * N. Gvozdenovic, M. Laurent, and F. Vallentin.  [Block-diagonal Semidefinite Programming Hierarchies for 0/1 Programming](http://dx.doi.org/10.1016/j.orl.2008.10.003).  Operations Research Letters 37:27-31, 2009. [Preprint](http://arxiv.org/pdf/0712.3079).
 
  * W. W. Hager, D. T. Phan, and H. Zhang.  [An exact algorithm for graph partitioning](http://dx.doi.org/10.1007/s10107-011-0503-x).  Mathematical Programming 137:531-556, 2013.  
 
-
  * V. Hähnke, M. Rupp, M. Krier, F. Rippmann, and G. Schneider. [Pharmacophore alignment search tool: Influence of canonical atom labeling on similarity searching](http://dx.doi.org/10.1002/jcc.21574).  Journal of Computational Chemistry 31(15):2810-2826, 2010.
-
 
  * V. Hähnke, M. Rupp, A. Hartmann, and G. Schneider. [Pharmacophore Alignment Search Tool (PhAST): Significance Assessment of Chemical Similarity](http://dx.doi.org/10.1002/minf.201300021).  Molecular Informatics, 32:625-646, 2013.
 
