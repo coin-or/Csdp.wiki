@@ -272,7 +272,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * Z. Li, J. Liu, and X. Tang. [Constrained Clustering via Spectral Regularization](http://dx.doi.org/10.1109/CVPR.2009.5206852).  IEEE Conference on Computer Visition and Pattern Recognition, 421-428, 2009.
 
- * B. Lidicky and F. Pfender.  Semidefinite Programming and Ramsey Numbers](https://doi-org.nmt.idm.oclc.org/10.1137/18M1169473)   SIAM Journal on Discrete Mathematics 35(4):2328-2344, 2021.
+ * B. Lidicky and F. Pfender.  [Semidefinite Programming and Ramsey Numbers](https://doi-org.nmt.idm.oclc.org/10.1137/18M1169473)   SIAM Journal on Discrete Mathematics 35(4):2328-2344, 2021.
 
  * C. H. R. Lima, U. Lall, T. Jabara, and A. G. Barnston.  [ Statistical Prediction of ENSO from Subsurface Sea Temperature Using a Nonlinear Dimensionality Reduction](http://dx.doi.org/10.1175/2009JCLI2524.1).  Journal of Climate 22:4501-4519, 2009.
 
