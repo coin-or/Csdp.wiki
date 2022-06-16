@@ -194,7 +194,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * A. Grzesik, P. Hu, and J. Volec. [Minimum Number of Edges That Occur in Odd Cycles](https://doi.org/10.1016/j.jctb.2018.12.003). Journal of Combinatorial Theory, Series B, December 14, 2018. https://doi.org/10.1016/j.jctb.2018.12.003.
 
- * A. Grzesik, J. Lee, B. Lidicky, and J. Volec.  [On Tripartite Common Graphs]{https://doi.org/10.1017/S0963548322000074}.  Combinatorics, Probability and Computing, 1-17, 2020.
+ * A. Grzesik, J. Lee, B. Lidicky, and J. Volec.  [On Tripartite Common Graphs](https://doi.org/10.1017/S0963548322000074).  Combinatorics, Probability and Computing, 1-17, 2020.
 
  * N. Gvozdenovic, M. Laurent, and F. Vallentin.  [Block-diagonal Semidefinite Programming Hierarchies for 0/1 Programming](http://dx.doi.org/10.1016/j.orl.2008.10.003).  Operations Research Letters 37:27-31, 2009. [Preprint](http://arxiv.org/pdf/0712.3079).
 
