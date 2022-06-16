@@ -62,7 +62,7 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
 
  * J. Balogh, F. C. Clemen, and B. Lidicky.  [Maximum Number of Almost Similar Triangles in the Plane](https://doi-org.nmt.idm.oclc.org/10.1016/j.comgeo.2022.101880) Computational Geometry 105:101880, 2022.
 
- * J. Balogh, F. C. Clemen, and B. Lidicky.  [Solving Turán's tetrahedron problem for the ℓ 2 ℓ_2‐norm] To Appear in Journal of the London Mathematical Society, 2022.
+ * J. Balogh, F. C. Clemen, and B. Lidicky.  [Solving Turán's tetrahedron problem for the ℓ 2 ℓ_2‐norm](https://doi-org.nmt.idm.oclc.org/10.1016/j.comgeo.2022.101880) To Appear in Journal of the London Mathematical Society, 2022.
 
  * X. Bao, N. V. Shainidis, and M. Tawarmalani.  [Semidefinite relaxations for quadratically constrained quadratic programming: A review and comparisons](http://dx.doi.org/10.1007/s10107-011-0462-2).  Mathematical Programming 129(1):129-157, 2011.  
 
