@@ -421,6 +421,8 @@ CSDP has been used by a number of researchers to solve SDP problems arising in t
  * B. Yu, K. Yuan, D. Ding, and D. Z. Pan.  [Layout Decomposition for Triple Patterning Lithography](http://dx.doi.org/10.1109/TCAD.2014.2387840).  IEEE Transactions on Computer-Aided Design of Integerated  Circuits and Systems, 34(3):433-446, 2015.
 
  * S. Zarbafian, M. Moghadasi, A. Roshandelpoor, F. Nan, K. Li, P. Vakli, S. Vajda, D. Kozakov, and I. Ch. Paschalidis. [Protein Docking Refinement by Convex Underestimation in the Low-Dimensional Subspace of Encounter Complexes](https://doi.org/10.1038/s41598-018-23982-3). Scientific Reports 8 (1): 5896, 2018. 
+
+ * M. Zeng.  [Feynman Integrals from Positivity Constraints](https://doi.org/10.1007/JHEP09(2023)042).  _Journal of High Energy Physics _, 2023.9:1-43.
  
  * X. Zeng.  [Inner Product Laplacian Embedding Based on Semidefinite Programming](http://dx.doi.org/10.4236/jsip.2011.23027).  Journal of Signal and Information Processing 2:196-204, 2011.
 
